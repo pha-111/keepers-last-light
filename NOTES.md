@@ -38,6 +38,13 @@ dev/playtest.mjs（CDP 真实鼠标点击）：21/21 通过，零控制台错误
 screenshots/1-title.jpg（开场全景）、2-play.jpg（解谜中）、3-npc.jpg（与布拉姆对话）、
 4-end.jpg（结局）。1280×800 JPEG，各 ≤256 KiB。
 
+## 交付状态
+- 本地 git commit：d387950c38384175a40f6c6d16a8dcf8aa8a716f（干净，无未提交改动）
+- main.ts 两次运行输出字节一致（diff -r 通过），dossier.json 520,475 字节
+- 通关测试：最终版重跑 21/21 通过，零控制台错误
+- Gate 自查五项：game/ 13 个条目、743,327 字节，index.html 5,671 字节；无任何外部引用
+  （无 fetch/XHR/WebSocket、无 http(s) 链接）；截图 4 张 JPEG、1280×800、各 ≤91,396 字节；
+  dossier 由 buildDossier 生成；全部 .js 语法检查通过且已在 Chrome 中实际运行
+
 ## 待父代理做
 创建 GitHub 仓库 pha-111/keepers-last-light 并 push、打包 bundle、提交。
-main.ts 两次运行字节一致性在截图就位后验证。
